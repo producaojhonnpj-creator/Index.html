@@ -1,0 +1,17 @@
+{
+  "name": "NUMBRA by VEIL",
+  "short_name": "NUMBRA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08080f",
+  "theme_color": "#08080f",
+  "icons": [
+    {
+      "src": "file_000000009990920e8c4b54962b2dfb23.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
